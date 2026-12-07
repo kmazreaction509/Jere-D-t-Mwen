@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Jere Dèt Mwen</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1f7a5a">
+<link rel="icon" href="icon-192.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
 :root{--bg:#f6f7f9;--card:#fff;--tx:#1b2430;--mut:#6b7684;--br:#e2e6ec;--ac:#1f7a5a;--acb:#e3f4ed;--dg:#c0392b;--dgb:#fbeae8;color-scheme:light}
@@ -132,6 +135,7 @@ $("add").onclick=function(){
   save();render();
 };
 render();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
 </script>
 </body>
 </html>
